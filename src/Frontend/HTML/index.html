@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lojinha do Zé</title>
+    <link rel="stylesheet" href="/src/Frontend/CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-pVf5JTG58I2cf0aR2jcU9mj1C3Fqh5rQx0Ehz+lmxxtsw9uVdWm5XgXDe4DqQhJKqZX+DNrq1G7QH37SgZWnLA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+    >
+</head>
+<body>
+
+    <header class="topo">
+        <h1 class="logo">Lojinha do seu zé</h1>
+        <button id="abrirCarrinho" class="btn-carrinho" ;>🛒 Carrinho</button>        
+    </header>
+    
+    <main class="container-produtos">
+
+        <div class="produto-card">
+            <img src="/src/Frontend/images/p1.jpg" alt="Produto 1">
+            <h2>Produto 1</h2>
+            <p class="preco">R$ 49,90</p>
+            <button class="btn-adicionar" data-id="1">
+                <i class="fa-solid fa-plus"></i>Adicionar ao Carrinho</button>
+        </div>
+
+        <div class="produto-card">
+                <img src="/src/Frontend/images/p2.jpg" alt="Produto 2">
+                <h2>Produto 2</h2>
+                <p class="preco">R$ 99,90</p>
+                <button class="btn-adicionar" data-id="2">
+                    <i class="fa-solid fa-plus"></i>Adicionar ao Carrinho</button>
+        </div>
+    </main>    
+
+        <aside id="carrinho" class="carrinho">
+            <div class="carrinho-header">
+                <h2><i class="fa-solid fa-cart-shopping"></i>Carrinho</h2>
+                <button id="fecharCarrinho" class="btn-fechar">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div id="carrinho-itens"></div>
+
+            <div class="carrinho-footer">
+                <p>Total: R$ <span id="total">0.00</span></p>
+                <button id="limparCarrinho" class="btn-limparCarrinho">Limpar Carrinho</button>
+                <button class="btn-finalizar">
+                    <i class="fa-solid fa-credit-card"></i>Finalizar Compra
+                </button>
+            
+            </div>
+        </aside>
+
+        <div class="overlay" id="overlay"></div>
+    
+
+    <script src="/src/Frontend/JS/script.js"></script>
+    
+</body>
+</html>
